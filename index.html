@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baye Sociale - Accueil</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #198754; /* Vert Bootstrap */
+      color: white;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh; /* Hauteur écran */
+    }
+    main {
+      flex: 1; /* Le contenu prend tout l’espace restant */
+    }
+    .navbar {
+      background-color: #145c32 !important; /* Vert foncé menu */
+    }
+    .navbar .nav-link {
+      color: white !important;
+    }
+    .jumbotron {
+      background: transparent;
+    }
+    .btn-light {
+      background-color: white;
+      color: #198754;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #145c32;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu de navigation -->
+  <nav class="navbar navbar-expand-lg shadow-sm">
+    <a class="navbar-brand" href="index.html">
+      <img src="logo.jpg" alt="Baye Sociale" style="height:100px;padding: -25px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="programmes.html">Programmes</a></li>
+        <li class="nav-item"><a class="nav-link" href="impact.html">Impact</a></li>
+        <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Section accueil -->
+  <main class="d-flex flex-column justify-content-center align-items-center text-center">
+    <header class="jumbotron bg-transparent">
+      <h1 class="display-4">Bienvenue sur Baye Sociale</h1>
+      <p class="lead" style="color: #ffd700;">L’humanitaire par l’amour, la solidarité et la spiritualité</p>
+      <a href="apropos.html" class="btn btn-light btn-lg">Découvrir notre mission</a>
+    </header>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-white text-center">
+    <p>&copy; 2025 Baye Sociale - Tous droits réservés</p>
+  </footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

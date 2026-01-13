@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baye Sociale - Impact</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    html, body {
+        height: 100%; /* obligatoire pour le flex */
+        margin: 0;
+    }
+
+    /* Background */
+    body {
+        background-image: url('logo.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-color: rgba(0,0,0,0.4);
+        z-index: -1;
+    }
+
+    /* Navbar compacte */
+    .navbar {
+        background-color: #145c32 !important;
+        padding: 0.3rem 1rem;
+        min-height: 60px;
+    }
+    .navbar .navbar-brand img {
+        height: 50px;
+        padding: 0;
+    }
+    .navbar .nav-link {
+        color:white !important;
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Main pousse le footer */
+    main {
+        flex: 1;
+    }
+
+    footer {
+        background-color: #145c32;
+        padding: 15px;
+        margin-top: auto; /* colle en bas */
+    }
+  </style>
+</head>
+<body>
+
+<!-- Menu de navigation -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <a class="navbar-brand" href="index.html">
+    <img src="logo.jpg" alt="Baye Sociale">
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active"><a class="nav-link" href="index.html">Accueil</a></li>
+      <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+      <li class="nav-item"><a class="nav-link" href="programmes.html">Programmes</a></li>
+      <li class="nav-item"><a class="nav-link" href="impact.html">Impact</a></li>
+      <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Contenu -->
+<main class="container my-5">
+  <h2 class="text-center mb-4" style="color: #ffd700;">Notre Impact</h2>
+  <p class="text-justify">
+    Baye Sociale adopte une approche <strong>holistique et spirituelle</strong> de l’humanitaire :
+    matériel, éducatif, psychosocial, économique et spirituel.  
+    Nos actions privilégient l’autonomie et la résilience des bénéficiaires.
+  </p>
+
+  <h4 class="mt-5">Quelques résultats clés</h4>
+  <ul>
+    <li>👩‍🧵 Plus de 200 femmes formées à l’entrepreneuriat</li>
+    <li>📚 Des centaines d’enfants soutenus dans leur scolarisation</li>
+    <li>♿ Des personnes handicapées intégrées professionnellement</li>
+    <li>🕊 Des ateliers spirituels réguliers pour renforcer la solidarité</li>
+  </ul>
+
+  <h4 class="mt-5">Témoignages</h4>
+  <blockquote class="blockquote">
+    <p>« Grâce à Baye Sociale, j’ai pu créer ma propre coopérative artisanale. »</p>
+    <footer class="blockquote-footer" style="color: #ffd700;">Awa, bénéficiaire du programme Taxawaayu Jiggen</footer>
+  </blockquote>
+
+  <blockquote class="blockquote">
+    <p>« Mon fils a pu poursuivre ses études et retrouver confiance en lui. »</p>
+    <footer class="blockquote-footer" style="color: #ffd700;">Mamadou, parent d’un enfant parrainé</footer>
+  </blockquote>
+</main>
+
+<!-- Footer -->
+<footer class="text-white text-center">
+  <p>&copy; 2025 Baye Sociale - Tous droits réservés</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
